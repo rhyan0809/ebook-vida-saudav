@@ -85,7 +85,22 @@ footer{padding:30px 0;color:var(--muted);font-size:.88rem}.footer-row{display:fl
 
 <section><div class="container"><div class="download"><div><h2>Leve o guia com você.</h2><p>Baixe o e-book completo com orientações, ideias de receitas e o roteiro de 30 dias para consultar quando quiser.</p></div><a class="btn" href="guia_30_dias_vida_mais_saudavel.pdf" download>Baixar e-book em PDF ↓</a></div></div></section>
 </main>
-<footer><div class="container footer-row"><span>© 30 Dias para uma Vida Mais Saudável</span><span>Feito para incentivar hábitos gentis e sustentáveis.</span></div></footer>
+
+<section style="max-width:500px;margin:30px auto;padding:20px;text-align:center;border:1px solid #ddd;border-radius:12px;font-family:Arial;">
+  <h2>Adquira seu e-book!</h2>
+  <p>Valor: <strong>R$ 5,90</strong></p>
+  <p>Chave Pix:</p>
+  <p><strong>57508775821</strong></p>
+  <button onclick="navigator.clipboard.writeText('57508775821').then(()=>alert('Chave Pix copiada!'))" style="background:#16a34a;color:white;padding:14px;border:0;border-radius:8px;">
+    Copiar chave Pix
+  </button>
+  <p>Após o pagamento, envie o comprovante:</p>
+  <a href="https://wa.me/5511944599040" style="display:inline-block;background:#16a34a;color:white;padding:14px;border-radius:8px;text-decoration:none;">
+    Enviar comprovante pelo WhatsApp
+  </a>
+</section>
+
+ <footer><div class="container footer-row"><span>© 30 Dias para uma Vida Mais Saudável</span><span>Feito para incentivar hábitos gentis e sustentáveis.</span></div></footer>
 <script>
 const tasks = [
 "Escolha um hábito de bem-estar para experimentar.","Deixe água acessível durante o dia.","Inclua uma fruta ou vegetal de que goste, se disponível.","Faça uma pausa para se movimentar de um jeito agradável.","Prepare um lanche simples.","Escolha uma atividade relaxante longe das telas.","Reflita sobre o que foi fácil e o que adaptar.",
@@ -111,6 +126,9 @@ function render(){
 function update(){const n=checked.length,p=Math.round(n/30*100);document.getElementById("progressText").textContent=`${n} de 30 atividades`;document.getElementById("progressPct").textContent=p+"%";document.getElementById("progressBar").style.width=p+"%";}
 document.getElementById("resetBtn").addEventListener("click",()=>{if(confirm("Quer apagar todas as marcações?")){checked=[];localStorage.removeItem(key);render();}});
 render();
+ 
+
+
 </script>
 </body>
 </html>
