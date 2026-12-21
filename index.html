@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Um guia gentil de 30 dias para desenvolver hábitos de alimentação, movimento, descanso e autocuidado.">
+<title>30 Dias para uma Vida Mais Saudável</title>
+<style>
+:root{--green:#315c4b;--green2:#47745f;--sage:#e8f0e9;--cream:#f7f5ef;--ink:#26332d;--muted:#68766e;--line:#dce5dd;--white:#fff;--orange:#d98a54}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit}.container{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(247,245,239,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:-.04em;color:var(--green);text-decoration:none;font-size:1.05rem}.brand span{color:var(--orange)}nav{display:flex;gap:24px;align-items:center}nav a{text-decoration:none;font-size:.9rem;color:var(--muted);font-weight:650}nav a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--green);color:white;padding:13px 19px;border-radius:999px;text-decoration:none;font-weight:750;border:0;cursor:pointer;transition:.2s}.btn:hover{background:#244a3b;transform:translateY(-1px)}.btn.secondary{background:white;color:var(--green);border:1px solid var(--line)}
+.hero{padding:74px 0 68px;background:radial-gradient(circle at 80% 25%,#e4ecdf 0,transparent 28%),linear-gradient(135deg,#f7f5ef,#eef3ec)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:48px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:.78rem;letter-spacing:.13em;font-weight:850;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--orange)}
+h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.02;letter-spacing:-.065em;color:var(--green);margin:18px 0}.hero p{font-size:1.12rem;color:var(--muted);max-width:550px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-art{min-height:400px;border-radius:32px;background:linear-gradient(145deg,#dfeade,#f1e8d9);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 22px 60px #315c4b1c}
+.art-circle{width:270px;height:270px;border-radius:50%;background:#f8f5e9;display:grid;place-items:center;font-size:7rem;box-shadow:0 20px 50px #315c4b1a}.art-tag{position:absolute;background:white;border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-weight:750;color:var(--green);box-shadow:0 10px 25px #26332d12}.tag1{top:45px;left:25px}.tag2{right:22px;bottom:45px}
+section{padding:76px 0}.section-head{max-width:650px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.05em;line-height:1.1;color:var(--green);margin:12px 0}.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:0 8px 25px #26332d08}.card .emoji{font-size:2rem}.card h3{color:var(--green);margin:12px 0 6px}.card p{color:var(--muted);margin:0}
+.soft{background:var(--sage)}.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:24px;padding:26px}.panel h3{margin-top:0;color:var(--green)}
+.day-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.day{display:flex;gap:11px;align-items:flex-start;padding:13px;border:1px solid var(--line);border-radius:14px;background:#fff}.day input{accent-color:var(--green);width:18px;height:18px;margin-top:4px}.day label{font-size:.92rem}.day small{display:block;color:var(--muted)}
+.progress{height:9px;border-radius:20px;background:#e7eee8;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;width:0;background:var(--green2);transition:width .25s}
+.progress-meta{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted)}
+.recipe-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.recipe{background:white;border:1px solid var(--line);border-radius:20px;padding:22px}.recipe h3{margin:0 0 8px;color:var(--green)}.recipe p{margin:0;color:var(--muted)}
+.notice{border-left:4px solid var(--orange);padding:15px 18px;background:#fff8f0;border-radius:0 14px 14px 0;color:#5e5145}
+.download{background:var(--green);color:white;border-radius:30px;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:25px}.download h2{font-size:2.2rem;letter-spacing:-.04em;line-height:1.1;margin:0 0 10px}.download p{color:#dbe7df;margin:0;max-width:600px}.download .btn{background:white;color:var(--green);white-space:nowrap}
+footer{padding:30px 0;color:var(--muted);font-size:.88rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media(max-width:800px){nav{display:none}.hero{padding:48px 0}.hero-grid,.split{grid-template-columns:1fr}.hero-art{min-height:300px}.cards{grid-template-columns:1fr}.day-list,.recipe-grid{grid-template-columns:1fr}.download{align-items:flex-start;flex-direction:column;padding:30px}.download h2{font-size:1.8rem}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#inicio">30 DIAS<span>.</span></a>
+<nav><a href="#sobre">O guia</a><a href="#plano">Plano de 30 dias</a><a href="#receitas">Receitas</a><a href="#cuidados">Cuidados</a></nav>
+<a class="btn" href="guia_30_dias_vida_mais_saudavel.pdf" download>Baixar e-book ↓</a>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="container hero-grid">
+<div><div class="eyebrow">Pequenos passos, bons hábitos</div>
+<h1>30 dias para uma vida mais saudável.</h1>
+<p>Um guia gentil para desenvolver hábitos de alimentação, movimento, descanso e autocuidado — sem dietas radicais, cobranças ou promessas milagrosas.</p>
+<div class="actions"><a class="btn" href="#plano">Começar o desafio <span>→</span></a><a class="btn secondary" href="#sobre">Conhecer o guia</a></div>
+</div>
+<div class="hero-art" aria-label="Ilustração decorativa de alimentos saudáveis"><div class="art-tag tag1">🌱 Um dia de cada vez</div><div class="art-circle">🥑</div><div class="art-tag tag2">💧 Cuidar de você</div></div>
+</div></section>
+
+<section id="sobre"><div class="container">
+<div class="section-head"><div class="eyebrow">O que você vai encontrar</div><h2>Saúde é feita de hábitos possíveis.</h2><p>Não existe fórmula mágica. O objetivo é descobrir pequenas atitudes que façam sentido na sua rotina e que você consiga manter com tranquilidade.</p></div>
+<div class="cards">
+<article class="card"><div class="emoji">🥗</div><h3>Alimentação variada</h3><p>Ideias para combinar alimentos do dia a dia, respeitando preferências, cultura e disponibilidade.</p></article>
+<article class="card"><div class="emoji">🚶</div><h3>Movimento prazeroso</h3><p>Caminhar, dançar, brincar ou praticar uma atividade segura de que você goste.</p></article>
+<article class="card"><div class="emoji">🌙</div><h3>Descanso e bem-estar</h3><p>Valorize o sono, as pausas, o lazer e uma relação respeitosa com seu corpo.</p></article>
+</div></div></section>
+
+<section class="soft" id="plano"><div class="container split">
+<div><div class="eyebrow">Seu roteiro</div><div class="section-head"><h2>Um plano leve para 30 dias.</h2><p>Marque cada atividade quando experimentar. Não precisa fazer tudo perfeitamente: adapte, descanse e retome quando quiser.</p></div>
+<div class="panel"><h3>Seu progresso</h3><div class="progress-meta"><span id="progressText">0 de 30 atividades</span><strong id="progressPct">0%</strong></div><div class="progress"><span id="progressBar"></span></div><button class="btn secondary" id="resetBtn" type="button">Reiniciar marcações</button></div>
+</div>
+<div class="panel"><h3>Checklist dos 30 dias</h3><div class="day-list" id="dayList"></div></div>
+</div></section>
+
+<section id="receitas"><div class="container"><div class="section-head"><div class="eyebrow">Na cozinha</div><h2>Ideias simples e flexíveis.</h2><p>Use o que tiver disponível e adapte as receitas ao seu gosto. As sugestões não são regras nem substituem refeições de que você precise.</p></div>
+<div class="recipe-grid">
+<article class="recipe"><h3>🥪 Sanduíche colorido</h3><p>Pão com queijo, ovo ou outro recheio de sua preferência. Se quiser, acrescente tomate, cenoura ralada ou folhas.</p></article>
+<article class="recipe"><h3>🍓 Iogurte com fruta e aveia</h3><p>Coloque iogurte em uma tigela, acrescente fruta picada e aveia. Sementes ou castanhas podem ser opcionais.</p></article>
+<article class="recipe"><h3>🍳 Omelete com legumes</h3><p>Misture ovos, acrescente legumes picados e prepare em uma frigideira. Sirva com pão, arroz ou outro acompanhamento.</p></article>
+<article class="recipe"><h3>🍌 Vitamina de fruta</h3><p>Bata leite ou bebida adequada com banana ou outra fruta. Aveia pode ser acrescentada. Não precisa substituir uma refeição.</p></article>
+</div></div></section>
+
+<section class="soft" id="cuidados"><div class="container split">
+<div><div class="eyebrow">Importante</div><div class="section-head"><h2>Cuide de você com respeito.</h2><p>Seu corpo merece cuidado em todas as fases da vida. O peso ou a aparência não definem seu valor.</p></div></div>
+<div class="panel"><h3>Alguns lembretes importantes</h3>
+<ul>
+<li>Evite jejum, pular refeições ou cortar grupos alimentares por conta própria.</li>
+<li>Não use exercícios como punição por comer.</li>
+<li>Beba água ao longo do dia e respeite sua sede.</li>
+<li>Descanse quando precisar; recuperação também é parte do cuidado.</li>
+<li>Se você ainda está crescendo ou tem dúvidas sobre alimentação e saúde, converse com um responsável de confiança e um profissional de saúde.</li>
+</ul>
+<div class="notice"><strong>Este site é educativo.</strong> Não promete emagrecimento nem substitui orientação individual de médico ou nutricionista. Se preocupações com comida ou aparência estiverem causando sofrimento, peça apoio.</div>
+</div>
+</div></section>
+
+<section><div class="container"><div class="download"><div><h2>Leve o guia com você.</h2><p>Baixe o e-book completo com orientações, ideias de receitas e o roteiro de 30 dias para consultar quando quiser.</p></div><a class="btn" href="guia_30_dias_vida_mais_saudavel.pdf" download>Baixar e-book em PDF ↓</a></div></div></section>
+</main>
+<footer><div class="container footer-row"><span>© 30 Dias para uma Vida Mais Saudável</span><span>Feito para incentivar hábitos gentis e sustentáveis.</span></div></footer>
+<script>
+const tasks = [
+"Escolha um hábito de bem-estar para experimentar.","Deixe água acessível durante o dia.","Inclua uma fruta ou vegetal de que goste, se disponível.","Faça uma pausa para se movimentar de um jeito agradável.","Prepare um lanche simples.","Escolha uma atividade relaxante longe das telas.","Reflita sobre o que foi fácil e o que adaptar.",
+"Experimente uma fruta, legume ou preparação diferente.","Monte uma refeição variada com o que estiver disponível.","Convide alguém para caminhar, dançar ou brincar.","Faça pausas durante longos períodos sentado.","Prepare uma opção de café da manhã ou lanche.","Tente uma rotina tranquila antes de dormir.","Reconheça uma conquista que não tenha relação com aparência.",
+"Escolha uma atividade física de que goste.","Faça uma refeição com calma, se possível.","Converse com a família sobre opções de alimentos.","Descanse quando perceber cansaço.","Experimente uma receita simples.","Passe um tempo com alguém que faça bem a você.","Avalie quais hábitos cabem na sua vida.",
+"Repita um hábito que ajudou sua disposição.","Experimente uma nova forma prazerosa de se movimentar.","Organize o que precisa para o dia seguinte.","Busque variedade nas refeições, sem proibições.","Faça algo relaxante ou criativo.","Converse com alguém de confiança sobre uma dúvida de saúde.","Perceba como estão energia, humor e sono.","Escolha dois hábitos simples para continuar.","Celebre seu esforço e o que aprendeu."
+];
+const key="habitos30dias-v1";
+let checked = JSON.parse(localStorage.getItem(key)||"[]");
+const list=document.getElementById("dayList");
+function render(){
+ list.innerHTML="";
+ tasks.forEach((task,i)=>{
+  const item=document.createElement("div"); item.className="day";
+  const input=document.createElement("input"); input.type="checkbox"; input.id="d"+i; input.checked=checked.includes(i);
+  input.addEventListener("change",()=>{checked=input.checked?[...checked,i]:checked.filter(x=>x!==i);localStorage.setItem(key,JSON.stringify(checked));update();});
+  const label=document.createElement("label"); label.htmlFor="d"+i;
+  label.innerHTML=`<strong>Dia ${i+1}</strong><small>${task}</small>`;
+  item.append(input,label);list.append(item);
+ });
+ update();
+}
+function update(){const n=checked.length,p=Math.round(n/30*100);document.getElementById("progressText").textContent=`${n} de 30 atividades`;document.getElementById("progressPct").textContent=p+"%";document.getElementById("progressBar").style.width=p+"%";}
+document.getElementById("resetBtn").addEventListener("click",()=>{if(confirm("Quer apagar todas as marcações?")){checked=[];localStorage.removeItem(key);render();}});
+render();
+</script>
+</body>
+</html>
